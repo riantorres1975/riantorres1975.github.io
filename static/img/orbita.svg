@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 48" fill="none">
- <defs><linearGradient id="a" x2=".7" y2="1"><stop stop-color="#fff4ca"/><stop offset="1" stop-color="#efa849"/></linearGradient></defs>
- <g transform="rotate(-28 28 24)" fill="url(#a)">
-  <path d="M10 22a18.1 18.1 0 0 1 36 0h-4a14.3 14.3 0 0 0-28 0zM11 29a18 18 0 0 0 34 0l-4 .6a14.4 14.4 0 0 1-26 0z"/>
-  <path d="M10 18C-6 21-5 28 28 28s34-7 18-10c12 4 9 6-18 6S-2 22 10 18Z"/>
- </g>
- <path fill="#ffe2a3" d="M43 2q.6 5.4 6 6-5.4.6-6 6-.6-5.4-6-6 5.4-.6 6-6"/>
+ <defs><linearGradient id="oro" x2=".4" y2="1"><stop stop-color="#fff7ce"/><stop offset="1" stop-color="#ffac47"/></linearGradient></defs>
+ <path fill="url(#oro)" d="M6 43 25 5h6l9 18-6 3-6-13-14 30zm30-13 6-3 8 16h-8z"/>
+ <path d="M18 21C9 26 2 32 3 35c2 5 16 1 29-5s22-14 20-18c-1-2-5-2-12-1 7-2 12-2 13 1 3 5-7 14-20 21S4 44 2 37c-2-5 6-11 16-16Z" fill="#ffcf7e"/>
+ <path d="M43 1q.6 6 6 7-5.4.6-6 7-.8-6-7-7 6-1 7-7" fill="#fff2bb"/>
 </svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 680">
+ <defs>
+  <radialGradient id="l">
+   <stop stop-color="#fff"/><stop offset=".09" stop-color="#fff8d2"/>
+   <stop offset=".18" stop-color="#ffc460" stop-opacity=".58"/><stop offset=".38" stop-color="#ff9f48" stop-opacity=".14"/><stop offset="1" stop-color="#fc9f57" stop-opacity="0"/>
+  </radialGradient>
+  <g id="s">
+   <circle r="18" fill="url(#l)"/>
+   <path d="M0-13Q.5-.8 1 0Q.5.8 0 13Q-.5.8-1 0Q-.5-.8 0-13M-18 0Q0-1.7 18 0Q0 1.7-18 0" fill="#ffeac2"/>
+   <circle r="1.4" fill="white"/>
+  </g>
+  <g id="b" fill="#d8e9ff">
+   <circle r="1.35"/><circle r="3" opacity=".16"/><circle r="6" opacity=".06"/>
+  </g>
+  <g id="m">
+   <use href="#b" x="12" y="145"/><use href="#b" x="357" y="68"/><use href="#b" x="184" y="306"/>
+   <use href="#b" transform="translate(216 39) scale(.6)"/><use href="#b" transform="translate(211 170) scale(.5)"/>
+   <use href="#s" transform="translate(152 86) scale(.6)"/>
+   <use href="#s" transform="translate(378 240) scale(.38)"/>
+  </g>
+ </defs>
+ <use href="#s" x="683" y="93"/><use href="#s" transform="translate(84 521) scale(.88)"/>
+ <use href="#m"/><use href="#m" transform="translate(812 399) rotate(180)"/>
+ <use href="#m" transform="translate(70 324)"/><use href="#m" transform="translate(812 683) rotate(180) scale(.9)"/>
+</svg>
