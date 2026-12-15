@@ -23,6 +23,16 @@ Sitio de freelancer que vende páginas web, apps y automatización a pymes. Debe
 - `footer`, `a.wa-float` (botón flotante de WhatsApp; reemplaza el texto "WA" por ícono SVG vía CSS o JS)
 - Los elementos con `.reveal` deben animarse al entrar en pantalla.
 
+## Temática: universo y agujeros negros (OBLIGATORIA en toda la página)
+Rediseña TODO el sitio con estética espacial cinematográfica, inspirada en el ambiente de la ciencia ficción dura (estilo de películas como Interstellar y Project Hail Mary), pero con arte 100% original:
+- Hero: agujero negro con disco de acreción y lente gravitacional (anillo de luz curvado sobre/bajo el horizonte), dibujado en canvas/CSS/SVG, con rotación lenta del disco y estrellas con parallax sutil.
+- Paleta: negro profundo, blancos cálidos, dorado/ámbar del disco de acreción, toques de azul frío; acentos de luz dorada tipo estrella lejana/partículas brillantes.
+- Fondo de la página: campo de estrellas en varias capas (parallax al hacer scroll), polvo/nebulosa tenue; transiciones entre secciones como "viaje" (horizonte, órbitas).
+- Tarjetas como paneles de nave/instrumentación: bordes finos, retícula, HUD minimalista. Proceso (`.pasos`) como trayectoria orbital o "misión" por fases.
+- Tipografía amplia y espaciada estilo misión espacial.
+- PROHIBIDO: fotogramas, pósters, logos, nombres de las películas, personajes, citas textuales o música. Solo inspiración de atmósfera.
+- Mantén las reglas de rendimiento: canvas a ≤ 30 fps, pausa cuando no está visible (`IntersectionObserver` / `visibilitychange`), versión estática con `prefers-reduced-motion`, DPR limitado a 2.
+
 ## Animaciones sugeridas
 - Hero: entrada escalonada del texto, fondo animado (gradiente/mesh/partículas ligeras en canvas o CSS).
 - Reveal al hacer scroll con `IntersectionObserver` (añadir clase `.is-visible`).

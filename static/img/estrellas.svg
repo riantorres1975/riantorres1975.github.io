@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="520" viewBox="0 0 600 520" stroke-linecap="round">
+ <defs>
+  <path id="s" d="M8 64h0m64 101h0m52-128h0m-38 45h0m102 41h0m26 89h0m74-172h0m-22 115h0m97-66h0m-49 118h0m70-72h0m54 79h0m95-136h0m49 91h0M17 228h0m31 32h0m98-58h0m9 50h0m146 18h0m92-87h0m96 27h0m23 43h0M43 20h0m79 95h0m54 91h0m29-185h0m44 43h0m149-52h0m56 28h0m25 69h0m86-84h0"/>
+  <g id="p">
+   <use href="#s" stroke="#fff" opacity=".52"/>
+   <use href="#s" transform="translate(600 255) scale(-1)" stroke="#a4caff" opacity=".47" stroke-width="1.5"/>
+   <use href="#s" transform="translate(600 0) scale(-1 1)" stroke="#ffe4b8" opacity=".42" stroke-width=".9"/>
+  </g>
+ </defs>
+ <use href="#p"/>
+ <use href="#p" transform="translate(600 520) scale(-1)"/>
+</svg>

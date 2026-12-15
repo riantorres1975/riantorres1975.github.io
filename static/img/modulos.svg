@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="48" viewBox="0 0 288 48" fill="none" stroke="#ffd389" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round">
+ <rect x="4" y="8" width="40" height="32" rx="4"/><path d="M4 17h40M10 12.5h.1m5 0h.1m2 11L12 28l5 4.5m13.8-9L36 28l-5 4.5M26 22l-4 12"/>
+ <rect x="59" y="4" width="26" height="40" rx="5"/><path d="M68 9h8m-6 30h4m-9-22h5v5h-5zm9 0h5v5h-5zm-9 9h5v5h-5zm9 0h5v5h-5z"/>
+ <path d="M104 18v22h32V18m-34 0 5-11h26l5 11a4.5 5 0 0 1-9 0 4.5 5 0 0 1-9 0 4.5 5 0 0 1-9 0 4.5 5 0 0 1-9 0zm9 0 2-11m7 11V7m9 11-2-11m-13 33V28h12v12"/>
+ <circle cx="168" cy="7" r="3"/><path d="M168 10v5m-17 9h-3v9h3m34-9h3v9h-3m-23 1h12m-12-10v3m12-3v3"/><rect x="151" y="15" width="34" height="26" rx="7"/>
+ <circle cx="214" cy="22" r="16"/><path d="m226 34 9 9m-31-16 7-8 5 5 8-9m-6 0h6v6"/>
+ <path d="M246 28v-5a18 18 0 0 1 36 0v11q0 7-8 7h-7"/><rect x="245" y="22" width="8" height="14" rx="3"/><rect x="275" y="22" width="8" height="14" rx="3"/><rect x="260" y="39" width="7" height="4" rx="2"/>
+</svg>
