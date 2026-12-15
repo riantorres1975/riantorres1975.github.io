@@ -29,7 +29,7 @@ const PROYECTOS: &[Proyecto] = &[
     Proyecto { titulo: "UruGo", descripcion: "App web de transporte público de Uruapan: rutas de camiones y Teleférico, horarios y planificador de viajes de origen a destino.", imagen: "img/urugo.webp", tags: &["PWA", "TypeScript", "Mapas"], url: "https://www.urugo.app/" },
     Proyecto { titulo: "Full Party · Catálogo digital", descripcion: "PWA para tienda de artículos de fiesta: el cliente arma su pedido y lo envía por WhatsApp; panel admin de pedidos y catálogo en tiempo real.", imagen: "img/full-party.webp", tags: &["PWA", "React", "Supabase"], url: "https://www.fullpartyuruapan.com.mx/" },
     Proyecto { titulo: "Registro de transferencias", descripcion: "App segura para registrar pagos: login con rate-limit, datos bancarios cifrados AES-256, biometría, auditoría y papelera.", imagen: "", tags: &["TypeScript", "Seguridad", "Vercel"], url: "https://fullpartyregistropagos.vercel.app" },
-    Proyecto { titulo: "Generador de etiquetas", descripcion: "App de escritorio para inventario e impresión de etiquetas con códigos de barras EAN13/Code128 en impresoras térmicas.", imagen: "", tags: &["Electron", "Python", "FastAPI"], url: "https://github.com/riantorres1975/fullparty-etiquetas" },
+    Proyecto { titulo: "Full Party Labels", descripcion: "App de escritorio para catálogo e impresión de etiquetas con código de barras, imagen y precio en impresoras térmicas, sincronizada entre equipos.", imagen: "img/etiquetas.webp", tags: &["Electron", "Python", "Supabase"], url: "https://github.com/riantorres1975/fullparty-labels-releases" },
 ];
 
 const PASOS: &[(&str, &str)] = &[
