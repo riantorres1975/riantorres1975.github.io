@@ -1,0 +1,10 @@
+[package]
+name = "pagina-freelancer"
+version = "0.1.0"
+edition = "2021"
+
+# ponytail: zero dependencies. Rust genera HTML estático en build -> 0 KB de WASM, carga instantánea en GitHub Pages.
+[dependencies]
+
+[profile.release]
+opt-level = 3
